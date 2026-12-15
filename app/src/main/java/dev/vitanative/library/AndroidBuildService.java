@@ -315,7 +315,7 @@ public final class AndroidBuildService extends Service {
                     try (var metadata = Files.newInputStream(sfo)) {
                         license = new LibraryFiles(this).vita3kLicense(metadata.readNBytes(128 * 1024), target.titleId);
                     }
-                    if (license != null) Files.writeString(log, "Using the linked Vita3K base-game license.\n",
+                    if (license != null) Files.write(log, "Using the linked Vita3K base-game license.\n".getBytes(java.nio.charset.StandardCharsets.UTF_8),
                             java.nio.file.StandardOpenOption.CREATE, java.nio.file.StandardOpenOption.APPEND);
                 }
                 if (license != null) {

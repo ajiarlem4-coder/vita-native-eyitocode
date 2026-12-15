@@ -17,7 +17,6 @@ android {
         targetCompatibility JavaVersion.VERSION_17
         coreLibraryDesugaringEnabled true
     }
-}    }
 }
 
 dependencies {
